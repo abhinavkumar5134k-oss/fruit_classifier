@@ -1,0 +1,15 @@
+Python cache files
+
+pycache/
+*.py[cod]
+*$py.class
+
+Virtual environments (if you use them later)
+
+venv/
+env/
+
+OS hidden files
+
+.DS_Store
+Thumbs.db
